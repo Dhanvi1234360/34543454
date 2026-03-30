@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title> Slideshow </title>
+        <body>
+            <section>
+               <img class="myslideshow" 
+               src="https://codingal.s3.amazonaws.com/media/uploads/2021/07/09/image_7VpxyOa.png"
+               style="height:500px;">
+               <img class="myslideshow"
+               src="https://wallpaperaccess.com/full/394383.jpg"
+               style="height:500px;">
+            </section>
+            <script>
+               var myindex=0;
+               carousel();
+               function carousel(){
+                var i;
+                var x=document.getElementsByClassName("myslideshow");
+                for(i=0;i<x.length;i++)
+               {
+                x[i].style.display="none";
+               }
+               myindex++;
+               if(myindex > x.length){myindex=1}x[myindex-1].style.display="block";
+               setTimeout(carousel,3000);
+               }
+               
+            </script>
+        </body>
+    </head>
+</html>
